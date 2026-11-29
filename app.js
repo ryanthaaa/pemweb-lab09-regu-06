@@ -17,6 +17,10 @@ app.get('/', (req, res) => {
 });
 
 // === AREA PENDAFTARAN RUTE MODUL TIM === 
+
+const anggotaRoutes = require('./routes/anggotaRoutes');
+app.use('/api/anggota', anggotaRoutes);
+
 app.listen(PORT, () => {
     console.log(`Server berjalan pada http://localhost:${PORT}`); 
 });
