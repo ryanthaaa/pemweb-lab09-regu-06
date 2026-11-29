@@ -16,9 +16,11 @@ app.get('/', (req, res) => {
     }); 
 });
 
-// === AREA PENDAFTARAN RUTE MODUL TIM ===
-
+// === AREA PENDAFTARAN RUTE MODUL TIM === 
+const anggotaRoutes = require('./routes/anggotaRoutes');
 const bukuRoutes = require('./routes/bukuRoutes'); 
+
+app.use('/api/anggota', anggotaRoutes);
 app.use('/api/buku', bukuRoutes);
 
 app.listen(PORT, () => {
