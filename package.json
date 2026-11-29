@@ -1,0 +1,25 @@
+{
+  "name": "pemweb-lab09-regu-06",
+  "version": "1.0.0",
+  "description": "Latihan Git dan Github",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ryanthaaa/pemweb-lab09-regu-06.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ryanthaaa/pemweb-lab09-regu-06/issues"
+  },
+  "homepage": "https://github.com/ryanthaaa/pemweb-lab09-regu-06#readme",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0"
+  }
+}
